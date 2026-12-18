@@ -1,3 +1,3 @@
 # hatred2.github.io
 
-Web presence for the Brooklyn-based project space Hatred 2.
+Web presence for the Brooklyn-based project space hatred 2.
